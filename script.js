@@ -1,5 +1,5 @@
 let speech = new SpeechSynthesisUtterance();
-let voices=[]
+let voices=[];
 
 let voiceSelect = document.querySelector("select");
 
@@ -14,7 +14,8 @@ voiceSelect.addEventListener("change",() =>{
 })
 
 document.querySelector("button").addEventListener("click", () =>{
-    speech.txt= document.querySelector("textarea").value;
+    speech.text= document.querySelector("textarea").value;
     window.speechSynthesis.speak(speech);
+
 
 })
